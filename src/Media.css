@@ -1,0 +1,345 @@
+@media (max-width: 1024px) {
+.invText, .musicBlock > p, .dressCode, .child p, .formBlock{
+  width: 70%;
+}
+.headForm{
+  width: 80%;
+}
+
+.headerBlock header {
+  padding-top: 50%;
+}
+
+.place {
+  height: 90vh;
+}
+
+.logoBlock img{
+  width: 170px;
+}
+
+}
+
+@media (max-width: 768px) {
+  #root {
+  background-size: 300px auto;
+}
+.invText,.headForm, .musicBlock > p, .dressCode, .child p, .formBlock{
+  width: 85%;
+}
+.date p {
+  width: 80%;
+}
+.time h3{
+  width: 80%;
+}
+
+.imgBlock {
+  height: 200px;
+}
+.formBlock h2{
+  font-size: 48px;
+}
+
+#cardFleur{
+  width: 60%;
+}
+
+#fleure{
+  width: 55%;
+  top: 0%;
+  left: 2%;
+}
+
+#kv{
+  width: 25%;
+  position: absolute;
+  bottom: 10px;
+  left: 30%;
+  z-index: 3;
+}
+
+#pol1, #pol2{
+  width: 35%;
+}
+
+#pol1{
+  top: 15%;
+  right: 15%;
+}
+#pol2{
+  bottom: 10%;
+  right: 15%;
+}
+
+
+
+
+
+}
+
+@media (max-width: 440px) {
+
+.site-content.russian .invitation h3{
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.site-content.russian .history h2{
+  font-size: 34px;
+}
+
+
+.imgBlock {
+  background-size: cover;
+  background-position: center;
+}
+
+.padd {
+  margin: 70px 0;
+}
+
+.headerBlock header h1 {
+  font-size: 48px;
+}
+
+.headerBlock header p {
+  font-size: 16px;
+}
+
+.headerBlock header {
+  padding-top: 80%;
+}
+
+h2 {
+  font-size: 42px;
+}
+
+.invText {
+  width: 90%;
+  gap: 14px;
+}
+
+.invitation p {
+  font-size: 26px;
+}
+
+.invitation img {
+  width: 60%;
+}
+
+.invitation  h3{
+  font-size: 42px;
+
+}
+
+
+.playBlock {
+  width: 80%;
+}
+
+.playlist {
+  padding: 25px 35px;
+  left: 35px;
+}
+.playlist h3 {
+  font-size: 18px;
+}
+
+.playlist p {
+  font-size: 14px;
+}
+
+.musicBlock > p {
+  font-size: 26px;
+}
+
+.playlist img{
+  width: 150px;
+}
+
+.history {
+  padding: 70px 0px;
+  gap: 30px;
+}
+
+.polar {
+  width: 110px;
+}
+
+
+.coinT,
+.coinB {
+  width: 35px;
+}
+
+.coinT {
+  top: 25px;
+  left: 70px;
+}
+.coinB {
+  bottom: 25px;
+  left: 5px;
+  transform: rotate(175deg);
+}
+
+.textHistory p {
+  font-size: 14px;
+}
+
+.date p {
+  font-size: 14px;
+}
+
+.date img {
+  margin: 25px 0;
+  width: 70%;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.place {
+  height: 70vh;
+}
+
+.placeBlock {
+  gap: 15px;
+  padding: 20px 15px; 
+}
+
+.placeBlock .p1 {
+  font-size: 18px;
+}
+
+.placeBlock .p2 {
+  font-size: 14px;
+}
+
+.programme p {
+  font-size: 16px;
+}
+
+.site-content.russian .progBlock .content-block:nth-child(2),
+.site-content.russian .progBlock .content-block:nth-child(3),
+.site-content.russian .progBlock .content-block:nth-child(4) {
+  top: 10px;
+}
+.progBlock .content-block:nth-child(3){
+  top: 20px;
+}
+
+.progBlock .content-block:nth-child(1){
+  bottom: 15px;
+ }
+
+.site-content.russian .progBlock .content-block:nth-child(1){
+  bottom: 20px;
+}
+.site-content.russian .progBlock .content-block:nth-child(3){
+  top: 0px;
+}
+
+.time{
+    height: 50%;
+padding: 40px 0 ;
+}
+
+.time h3{
+  width: 90%;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.site-content.russian .time h3{
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+
+.timeBlock{
+  gap: 25px;
+}
+.timeBlock .block{
+  gap: 5px;
+}
+.block .count{
+  font-size: 64px;
+}
+
+.block .text{
+  font-size: 14px;
+}
+.dressCode{
+  width: 100%;
+}
+
+.dressCode p{
+  font-size: 24px;
+  padding: 0 20px;
+}
+
+.color{
+  margin: 25px;
+  gap: 25px;
+}
+
+.color .col1, .col2, .col3, .col4, .col5{
+  width: 50px;
+  height: 50px;
+}
+
+.child{
+  padding: 50px 0;
+}
+
+.child p{
+  font-size: 24px;
+}
+
+.headForm{
+  font-size: 14px;
+  width: 95%;
+}
+
+
+.f1, .f2{
+  gap: 10px;
+}
+
+.formBlock{
+  width: 100%;
+ padding: 0 20px;
+}
+
+.formBlock .f1 .inpBlock label{
+  font-size: 14px;
+}
+
+.f1 p,.f2 p{
+  font-size: 14px;
+}
+
+.f2 h3{
+  font-size: 24px;
+}
+
+input{
+    font-size: 14px;
+}
+
+.logoBlock img{
+  width: 100px;
+}
+
+footer{
+  padding-left: 15px;
+}
+
+footer div{
+  font-size: 14px;
+}
+
+}

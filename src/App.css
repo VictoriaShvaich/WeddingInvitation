@@ -1,0 +1,829 @@
+.padd {
+  padding: 0 1%;
+  margin: 100px 0;
+}
+
+.language-switch {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  gap: 12px;
+  z-index: 10;
+}
+
+.language-switch button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  padding: 5px;
+}
+
+.language-switch button.active {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.language-switch button:hover {
+  opacity: 1;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  background-color: #fffefb;
+  background-image: url("/backPaper.jpg");
+  background-repeat: repeat;
+  background-size: 900px auto;
+}
+
+h2 {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 64px;
+  font-family: "Luxurious Script", cursive;
+}
+
+.app-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.site-content {
+  transition: filter 1s ease;
+}
+
+.site-content.blurred {
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+
+.cart {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("/cartHi.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 9999; /* Поверх всего */
+  cursor: pointer;
+
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 50px;
+}
+
+.cart.open-anim {
+  opacity: 0; 
+  transform: scale(1.1); 
+  pointer-events: none; 
+}
+
+
+@keyframes pulse {
+  0% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+
+p {
+  font-size: 20px;
+  font-family: "Abyssinica SIL", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.headerBlock {
+  padding: 0 1%;
+  background-image: url("/pres.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.headerBlock::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+.headerBlock > * {
+  position: relative;
+  z-index: 2; 
+}
+
+.headerBlock header {
+  height: 100vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  padding-top: 20%;
+  gap: 0px;
+}
+
+h1 {
+  font-family: "Luxurious Script", cursive;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 90px;
+}
+.headerBlock header p {
+  font-family: "Cinzel", serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 32px;
+}
+
+.invitation h3 {
+  font-family: "Italianno", cursive;
+  font-style: normal;
+  text-align: center;
+  font-weight: 400;
+  font-size: 48px;
+}
+
+.invitation {
+  font-family: "Italianno", cursive;
+  font-style: normal;
+  text-align: center;
+  font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.invText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  gap: 24px;
+}
+
+.invitation p {
+  font-size: 32px;
+  font-family: inherit;
+}
+
+.invitation .initial {
+  width: 300px;
+}
+
+.invitation img {
+  width: 35%;
+}
+
+.musicBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.playBlock {
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  width: 40%;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+.playlist {
+  padding: 25px 35px;
+  background-image: url("/playList.png");
+  background-size: contain;
+  background-position: center;
+  box-shadow: 10px 10px 10px rgb(169, 169, 169);
+  position: relative;
+  left: 50px;
+}
+
+.playlist img {
+  opacity: 70%;
+}
+
+.playlist h3 {
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.playlist p {
+  margin-bottom: 10px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.musicBlock > p {
+  width: 60%;
+  font-family: "Italianno", cursive;
+  font-style: normal;
+  text-align: center;
+  font-weight: 400;
+  font-size: 32px;
+}
+
+.record {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  right: 20px;
+}
+
+.history {
+  background-image: url("/backHist.png"); /* Укажите нужную вам высоту блока */
+  width: 100%;
+  background-size: auto 100%;
+  background-repeat: repeat;
+  background-position: center top;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: justify;
+  gap: 70px;
+  padding: 50px 0;
+}
+
+.polarBlock {
+  padding-top: 25px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.coinT,
+.coinB {
+  width: 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.coinT {
+  top: 40px;
+  left: 90px;
+  transform: rotate(-5deg);
+}
+.coinB {
+  bottom: 40px;
+  left: 10px;
+  transform: rotate(175deg);
+}
+
+.polar {
+  width: 150px;
+  transform: rotate(-5deg);
+}
+
+.textHistory {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 50%;
+}
+
+.textHistory p {
+  font-size: 20px;
+}
+
+.imgBlock {
+  background-image: url("/propos.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  height: 250px;
+  margin: 0;
+}
+
+.date {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.date p {
+  width: 50%;
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.date img {
+  margin: 50px 0;
+}
+
+.greenText {
+  background-color: #403f23;
+  border: 1px solid #403f23;
+  color: white;
+  text-align: center;
+}
+.greenText:hover {
+  background-color: inherit;
+  color: #403f23;
+  text-align: center;
+}
+
+.btn {
+  cursor: pointer;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.whiteText {
+  border: 1px solid white;
+  color: #fff;
+}
+
+.whiteText:hover {
+  background-color: #fff;
+  color: black;
+}
+
+.place {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  min-height: 600px;
+  height: 800px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.placeBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  gap: 25px;
+
+  background-image: url("/backOliv.png");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  max-width: 500px;
+  height: 100%;
+  max-height: 800px;
+
+  padding: 40px 15px;
+  box-sizing: border-box;
+}
+
+.placeBlock h2 {
+  margin-bottom: 10px;
+}
+
+.placeBlock .p1 {
+  font-family: "Cinzel", serif;
+  font-size: 24px;
+  margin: 0;
+}
+
+.placeBlock .p2 {
+  font-family: "Cinzel", serif;
+  font-size: 18px;
+  width: 100%;
+  max-width: 65%;
+}
+
+.placeBlock img {
+  width: 100%;
+}
+
+.programme {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.programme p {
+  font-family: "Cinzel", serif;
+  font-size: 18px;
+}
+
+.progBlock .content-block:nth-child(2),
+.progBlock .content-block:nth-child(3),
+.progBlock .content-block:nth-child(4) {
+  position: relative;
+  top: 30px;
+}
+
+.time {
+  background-image: url("/backHist.png");
+  height: 50%;
+  width: 100%;
+  background-size: auto 100%;
+  background-repeat: repeat;
+  background-position: center top;
+  margin-top: 35px;
+  z-index: 5;
+  position: relative;
+  padding: 50px 0 70px;
+  color: white;
+}
+
+.time h3 {
+  margin: auto;
+  width: 60%;
+  font-family: "Italianno", cursive;
+  font-style: normal;
+  text-align: center;
+  font-weight: 400;
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.timeBlock {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 70px;
+}
+
+.timeBlock .block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.block .count {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 98px;
+  line-height: 50px;
+}
+
+.block .text {
+  font-family: "Cinzel", serif;
+  font-size: 24px;
+}
+
+.cartPol {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+#cardFleur {
+  width: 40%;
+  margin: auto;
+}
+
+#fleure {
+  width: 30%;
+  position: absolute;
+  top: 10%;
+  transform: rotate(-20deg);
+  left: 20%;
+}
+
+#kv {
+  width: 17%;
+  position: absolute;
+  bottom: 10px;
+  left: 35%;
+  z-index: 3;
+}
+
+#pol1,
+#pol2 {
+  width: 25%;
+  position: absolute;
+}
+
+#pol1 {
+  transform: rotate(-20deg);
+  top: 15%;
+  right: 25%;
+}
+#pol2 {
+  transform: rotate(20deg);
+  bottom: 5%;
+  right: 25%;
+}
+
+.dressCode {
+  margin: 100px auto;
+  width: 50%;
+  text-align: center;
+}
+.dressCode p {
+  font-family: "Italianno", cursive;
+  font-style: normal;
+  text-align: center;
+  font-weight: 400;
+  font-size: 32px;
+}
+
+.color {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 25px;
+  gap: 25px;
+}
+
+.color .col1,
+.col2,
+.col3,
+.col4,
+.col5 {
+  background-size: 50px auto;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: block;
+}
+
+.col1 {
+  background-image: url("/col1.png");
+}
+.col2 {
+  background-image: url("/col2.png");
+}
+.col3 {
+  background-image: url("/col3.png");
+}
+.col4 {
+  background-image: url("/col4.png");
+}
+/* .col5 {
+  background-image: url("/backChil.png");
+} */
+
+.child {
+  background-image: url("/backChil.png");
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.child p {
+  font-family: "Italianno", cursive;
+  font-style: normal;
+  text-align: center;
+  font-weight: 400;
+  font-size: 32px;
+  color: white;
+  width: 50%;
+  margin: auto;
+}
+
+.formBlock {
+  width: 50%;
+  margin: auto;
+}
+
+.formBlock h2 {
+  text-align: center;
+}
+
+.headForm {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-size: 18px;
+  width: 70%;
+  margin: 0 auto 20px;
+}
+
+.f1,
+.f2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.f1 .inpBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.formBlock .f1 .inpBlock label {
+  font-size: 20px;
+  font-family: "Abyssinica SIL", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: right;
+}
+
+input {
+  width: 100%;
+  border: #403f23 1px solid;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 20px;
+  background-color: inherit;
+}
+
+.btnBlock {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.checkout {
+  border: #403f23 1px solid;
+  width: 100%;
+}
+
+textarea {
+  padding: 10px 15px;
+  height: 150px;
+  margin-bottom: 50px;
+  background-color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+textarea,
+input[type="text"] {
+  color: #000000;
+  font-size: 18px;
+  font-family: "Abyssinica SIL", serif;
+  opacity: 1;
+}
+
+
+textarea::placeholder,
+input::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+
+.f2 h3 {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+#send {
+  margin: 25px 0px 25px;
+  width: 100%;
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  background-color: #403f23;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0;
+  gap: 25px;
+  padding-left: 25px;
+  margin-top: 50px;
+}
+
+.logoBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  text-align: center;
+}
+
+.logoBlock img {
+  width: 200px;
+}
+
+.form-message {
+  text-align: center;
+  margin-top: 25px;
+  padding: 15px 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  border-radius: 5px;
+  animation: messageAppear 0.3s ease;
+}
+
+.form-message-success {
+  color: #3f4b29;
+  background-color: #e9eddf;
+  border: 1px solid #aab69a;
+}
+
+.form-message-error {
+  color: #a52a2a;
+  background-color: #f8eaea;
+  border: 1px solid #d9aaaa;
+}
+
+@keyframes messageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Заблокированная кнопка */
+button.btn-disabled,
+button.btn-disabled:hover,
+button.btn-disabled:focus,
+button.btn-disabled:active {
+  opacity: 0.4 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(50%);
+  transform: none !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}
+
+.site-content.russian .invitation,
+.site-content.russian .invitation p,
+.site-content.russian .musicBlock > p,
+.site-content.russian .time h3,
+.site-content.russian .dressCode p,
+.site-content.russian .dressCode h2,
+.site-content.russian .programme h2,
+.site-content.russian .programme h3,
+.site-content.russian .child p,
+.site-content.russian .invitation h3,
+.site-content.russian .formBlock h2,
+.site-content.russian .place h2,
+.site-content.russian h2 {
+  font-family: "Great Vibes", cursive;
+}
+
+
+.site-content.russian .date p,
+.site-content.russian .programme p,
+.site-content.russian .f2 h3,
+.site-content.russian .headForm,
+.site-content.russian .block .text,
+.site-content.russian .btn {
+  font-family: "Montserrat Alternates", sans-serif;
+}

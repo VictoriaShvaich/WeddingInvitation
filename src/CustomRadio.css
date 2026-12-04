@@ -1,0 +1,32 @@
+.custom-radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.hidden-radio {
+  display: none;
+}
+
+.checkout {
+  display: flex;            
+  justify-content: center;   
+  border: #403f23 1px solid;
+  padding: 15px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: "Cinzel", serif;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  background-color: inherit;
+  user-select: none;
+  box-sizing: border-box;  
+}
+
+.checkout.selected {
+  background-color: #403f23; 
+  color: white;
+  border-color: #403f23;
+}
