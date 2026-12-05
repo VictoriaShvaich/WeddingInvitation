@@ -122,7 +122,7 @@ function App() {
               </div>
             </div>
             <img
-              src="../public/heart.png"
+              src={`${import.meta.env.BASE_URL}heart.png`}
               alt="heart"
               data-aos="zoom-in"
               data-aos-delay="200"
@@ -134,7 +134,7 @@ function App() {
               <div className="playlist" data-aos="fade-right">
                 <h3>THE FIRST TIME</h3>
                 <p>Damiano David</p>
-                <img src="../public/parisMus.png" alt="" />
+                <img src={`${import.meta.env.BASE_URL}parisMus.png`}/>
               </div>
               <div className="record" data-aos="zoom-in" data-aos-delay="150">
                 <AudioPlay />
@@ -148,9 +148,9 @@ function App() {
 
           <div className="history">
             <div className="polarBlock" data-aos="zoom-in">
-              <img className="coinT" src="../public/coin.png" alt="" />
-              <img src="../public/polar.jpg" alt="" className="polar" />
-              <img className="coinB" src="../public/coin.png" alt="" />
+              <img className="coinT" src={`${import.meta.env.BASE_URL}coin.png`}/>
+              <img src={`${import.meta.env.BASE_URL}polar.jpg`} className="polar" />
+              <img className="coinB" src={`${import.meta.env.BASE_URL}coin.png`} alt="" />
             </div>
             <div className="textHistory" data-aos="fade-left">
               <h2>{text.history.h1 || "Love story"}</h2>
@@ -165,7 +165,7 @@ function App() {
           <div className="date padd" data-aos="fade-up">
             <h2>{text.date.h1}</h2>
             <p>{text.date.p}</p>
-            <img src="../public/calendar.png" alt="" data-aos="zoom-in" />
+            <img src={`${import.meta.env.BASE_URL}calendar.png`} alt="" data-aos="zoom-in" />
 
             {/* Передаем href, target и rel */}
             <div data-aos="fade-up" data-aos-delay="150">
@@ -184,7 +184,7 @@ function App() {
               <h2>{text.place.h1}</h2>
               <p className="p1">{text.place.p1}</p>
               <p className="p2">{text.place.p2}</p>
-              <img src="../public/place.png" alt="" data-aos="zoom-in" />
+              <img src={`${import.meta.env.BASE_URL}place.png`} alt="" data-aos="zoom-in" />
               <div data-aos="fade-up" data-aos-delay="150">
                 <Button
                   className="whiteText btn"
@@ -210,11 +210,11 @@ function App() {
           </div>
 
           <div className="cartPol padd" data-aos="fade-up">
-            <img src="../public/cartFleure.png" id="cardFleur" alt="" />
-            <img src="../public/fleur.png" id="fleure" alt="" />
-            <img src="../public/cartFlower.png" id="kv" alt="" />
-            <img src="../public/pol1.jpg" id="pol1" alt="" />
-            <img src="../public/pol2.jpg" id="pol2" alt="" />
+            <img src={`${import.meta.env.BASE_URL}cartFleure.png`} id="cardFleur" alt="" />
+            <img src={`${import.meta.env.BASE_URL}fleur.png`} id="fleure" alt="" />
+            <img src={`${import.meta.env.BASE_URL}cartFlower.png`} id="kv" alt="" />
+            <img src={`${import.meta.env.BASE_URL}pol1.jpg`} id="pol1" alt="" />
+            <img src={`${import.meta.env.BASE_URL}pol2.jpg`} id="pol2" alt="" />
           </div>
 
           <div className="dressCode padd" data-aos="fade-up">
@@ -237,7 +237,7 @@ function App() {
           <footer data-aos="fade-up">
             <div className="footerName">KEVIN</div>
             <div className="logoBlock">
-              <img src="../public/logo.PNG" alt="logoDiNucci" />
+              <img src={`${import.meta.env.BASE_URL}logo.PNG`} alt="logoDiNucci" />
               <div>09.09.2027</div>
             </div>
             <div className="footerName">VERONICA</div>
