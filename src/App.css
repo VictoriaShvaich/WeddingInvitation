@@ -80,7 +80,7 @@ h2 {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-image: url("/cartHi.png");
+  background-image: url("/cartHi.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -125,7 +125,7 @@ p {
 
 .headerBlock {
   padding: 0 1%;
-  background-image: url("/pres.png");
+  background-image: url("/pres.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -231,7 +231,7 @@ h1 {
 }
 .playlist {
   padding: 25px 35px;
-  background-image: url("/playList.png");
+  background-image: url("/playList.webp");
   background-size: contain;
   background-position: center;
   box-shadow: 10px 10px 10px rgb(169, 169, 169);
@@ -273,7 +273,7 @@ h1 {
 }
 
 .history {
-  background-image: url("/backHist.png"); /* Укажите нужную вам высоту блока */
+  background-image: url("/backHist.webp"); /* Укажите нужную вам высоту блока */
   width: 100%;
   background-size: auto 100%;
   background-repeat: repeat;
@@ -330,7 +330,7 @@ h1 {
 }
 
 .imgBlock {
-  background-image: url("/propos.png");
+  background-image: url("/propos.webp");
   background-size: contain;
   background-position: center;
   background-repeat: repeat;
@@ -410,7 +410,7 @@ h1 {
   color: white;
   gap: 25px;
 
-  background-image: url("/backOliv.png");
+  background-image: url("/backOliv.webp");
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
@@ -465,7 +465,7 @@ h1 {
 }
 
 .time {
-  background-image: url("/backHist.png");
+  background-image: url("/backHist.webp");
   height: 50%;
   width: 100%;
   background-size: auto 100%;
@@ -596,23 +596,23 @@ h1 {
 }
 
 .col1 {
-  background-image: url("/col1.png");
+  background-image: url("/col1.webp");
 }
 .col2 {
-  background-image: url("/col2.png");
+  background-image: url("/col2.webp");
 }
 .col3 {
-  background-image: url("/col3.png");
+  background-image: url("/col3.webp");
 }
 .col4 {
-  background-image: url("/col4.png");
+  background-image: url("/col4.webp");
 }
 /* .col5 {
   background-image: url("/backChil.png");
 } */
 
 .child {
-  background-image: url("/backChil.png");
+  background-image: url("/backChil.webp");
   width: 100%;
   background-size: cover;
   background-repeat: no-repeat;
