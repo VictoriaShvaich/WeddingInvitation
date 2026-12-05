@@ -34,7 +34,7 @@ export const francText = {
       },
       {
         date: " septembre",
-        p1: "Le jour où nous nous dirons « oui ». Cérémonie, apéritif au coucher du soleil, dîner, puis fête jusqu’au bout de la nuit",
+        p1: "Le jour où nous nous dirons «oui». Cérémonie, apéritif au coucher du soleil, dîner, puis fête jusqu’au bout de la nuit",
       },
       {
         date: " septembre",

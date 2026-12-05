@@ -24,9 +24,22 @@
   #root {
   background-size: 300px auto;
 }
+
+.headerBlock {
+  background-image: url("/pres.webp");
+}
+.cart{
+    background-image: url("/cartHi.webp");
+}
 .invText,.headForm, .musicBlock > p, .dressCode, .child p, .formBlock{
   width: 85%;
 }
+
+.invitation img {
+  width: 50%;
+}
+
+
 .date p {
   width: 80%;
 }
@@ -249,7 +262,7 @@ padding: 40px 0 ;
 
 .time h3{
   width: 90%;
-  font-size: 32px;
+  font-size: 28px;
   margin-bottom: 10px;
 }
 
