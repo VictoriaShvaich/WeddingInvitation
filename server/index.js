@@ -138,21 +138,15 @@ app.post("/api/rsvp", async (req, res) => {
       id: saved._id,
     });
 
-  } catch (error) {
-    console.error("❌ Ошибка сохранения:", error);
-
-    if (error.name === "ValidationError") {
-      return res.status(400).json({
-        success: false,
-        message: "Ошибка валидации данных",
-      });
-    }
-
-    return res.status(500).json({
-      success: false,
-      message: "Ошибка сервера при сохранении анкеты",
-    });
-  }
+} catch (error) {
+  console.error("❌ Ошибка сохранения:", error); // Это останется в логах Render
+  return res.status(500).json({
+    success: false,
+    message: "Ошибка сервера при сохранении анкеты",
+    // Явно передаем текст ошибки, чтобы он был виден
+    errorDetails: error.message 
+  });
+}
 });
 
 // GET — просмотр всех анкет
