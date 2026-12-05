@@ -72,7 +72,7 @@ const RsvpForm = ({ text }) => {
     setSubmitStatus(null);
 
     try {
-      const response = await fetch("https://weddinginvitation-xulq.onrender.com", {
+      const response = await fetch("https://weddinginvitation-xulq.onrender.com/api/rsvp", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
