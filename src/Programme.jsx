@@ -70,13 +70,13 @@ const Programme = ({text}) => {
               <h3>
                 <span>8</span> {text.programme.days[0].date}
               </h3>
-              <img src={`${import.meta.env.BASE_URL}bagage.webp`} alt="" />
+              <img src={`${import.meta.env.BASE_URL}bagage.webp`}  loading="lazy" alt="" />
             </div>
             <p>{text.programme.days[0].p1}</p>
           </div>
 
           <div className="content-block left-align">
-            <img src={`${import.meta.env.BASE_URL}ring.webp`} alt="" />
+            <img src={`${import.meta.env.BASE_URL}ring.webp`} loading="lazy" alt="" />
             <div className="progTextLeft">
               <h3>
                 <span>9</span> {text.programme.days[1].date}
@@ -90,12 +90,12 @@ const Programme = ({text}) => {
               <h3>
                 <span>10</span> {text.programme.days[2].date}
               </h3>
-              <img src={`${import.meta.env.BASE_URL}champ.webp`} alt="" />
+              <img src={`${import.meta.env.BASE_URL}champ.webp`} loading="lazy" alt="" />
             </div>
             <p>{text.programme.days[2].p1}</p>
           </div>
           <div className="content-block left-align">
-            <img src={`${import.meta.env.BASE_URL}car.webp`} alt="" />
+            <img src={`${import.meta.env.BASE_URL}car.webp`} loading="lazy" alt="" />
             <div className="progTextLeft">
               <h3>
                 <span>11</span> {text.programme.days[0].date}

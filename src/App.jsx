@@ -123,6 +123,7 @@ function App() {
             </div>
             <img
               src={`${import.meta.env.BASE_URL}heart.webp`}
+              loading="lazy"
               alt="heart"
               data-aos="zoom-in"
               data-aos-delay="200"
@@ -134,7 +135,7 @@ function App() {
               <div className="playlist" data-aos="fade-right">
                 <h3>THE FIRST TIME</h3>
                 <p>Damiano David</p>
-                <img src={`${import.meta.env.BASE_URL}parisMus.webp`}/>
+                <img src={`${import.meta.env.BASE_URL}parisMus.webp`} loading="lazy"/>
               </div>
               <div className="record" data-aos="zoom-in" data-aos-delay="150">
                 <AudioPlay />
@@ -148,9 +149,9 @@ function App() {
 
           <div className="history">
             <div className="polarBlock" data-aos="zoom-in">
-              <img className="coinT" src={`${import.meta.env.BASE_URL}coin.webp`}/>
-              <img src={`${import.meta.env.BASE_URL}polar.webp`} className="polar" />
-              <img className="coinB" src={`${import.meta.env.BASE_URL}coin.webp`} alt="" />
+              <img className="coinT" src={`${import.meta.env.BASE_URL}coin.webp`} loading="lazy"/>
+              <img src={`${import.meta.env.BASE_URL}polar.webp`} className="polar" loading="lazy" />
+              <img className="coinB" src={`${import.meta.env.BASE_URL}coin.webp`} loading="lazy" alt="" />
             </div>
             <div className="textHistory" data-aos="fade-left">
               <h2>{text.history.h1 || "Love story"}</h2>
@@ -160,12 +161,12 @@ function App() {
             </div>
           </div>
 
-          <div className="imgBlock" data-aos="fade-up"></div>
+          <div className="imgBlock" data-aos="fade-up" loading="lazy"></div>
 
           <div className="date padd" data-aos="fade-up">
             <h2>{text.date.h1}</h2>
             <p>{text.date.p}</p>
-            <img src={`${import.meta.env.BASE_URL}calendar.webp`} alt="" data-aos="zoom-in" />
+            <img src={`${import.meta.env.BASE_URL}calendar.webp`} loading="lazy" alt="" data-aos="zoom-in" />
 
             {/* Передаем href, target и rel */}
             <div data-aos="fade-up" data-aos-delay="150">
@@ -184,7 +185,7 @@ function App() {
               <h2>{text.place.h1}</h2>
               <p className="p1">{text.place.p1}</p>
               <p className="p2">{text.place.p2}</p>
-              <img src={`${import.meta.env.BASE_URL}place.webp`} alt="" data-aos="zoom-in" />
+              <img src={`${import.meta.env.BASE_URL}place.webp`} loading="lazy" alt="" data-aos="zoom-in" />
               <div data-aos="fade-up" data-aos-delay="150">
                 <Button
                   className="whiteText btn"
@@ -210,11 +211,11 @@ function App() {
           </div>
 
           <div className="cartPol padd" data-aos="fade-up">
-            <img src={`${import.meta.env.BASE_URL}cartFleure.webp`} id="cardFleur" alt="" />
-            <img src={`${import.meta.env.BASE_URL}fleur.webp`} id="fleure" alt="" />
-            <img src={`${import.meta.env.BASE_URL}cartFlower.webp`} id="kv" alt="" />
-            <img src={`${import.meta.env.BASE_URL}pol1.webp`} id="pol1" alt="" />
-            <img src={`${import.meta.env.BASE_URL}pol2.webp`} id="pol2" alt="" />
+            <img src={`${import.meta.env.BASE_URL}cartFleure.webp`} id="cardFleur" alt="" loading="lazy" />
+            <img src={`${import.meta.env.BASE_URL}fleur.webp`} id="fleure" alt="" loading="lazy" />
+            <img src={`${import.meta.env.BASE_URL}cartFlower.webp`} id="kv" alt="" loading="lazy" />
+            <img src={`${import.meta.env.BASE_URL}pol1.webp`} id="pol1" alt="" loading="lazy" />
+            <img src={`${import.meta.env.BASE_URL}pol2.webp`} id="pol2" alt="" loading="lazy" />
           </div>
 
           <div className="dressCode padd" data-aos="fade-up">
@@ -237,7 +238,7 @@ function App() {
           <footer data-aos="fade-up">
             <div className="footerName">KEVIN</div>
             <div className="logoBlock">
-              <img src={`${import.meta.env.BASE_URL}logo.webp`} alt="logoDiNucci" />
+              <img src={`${import.meta.env.BASE_URL}logo.webp`} loading="lazy" alt="logoDiNucci" />
               <div>09.09.2027</div>
             </div>
             <div className="footerName">VERONICA</div>
