@@ -7,7 +7,7 @@ export default function AudioPlay() {
 
   const handleClick = async () => {
     if (!audio.current) {
-      audio.current = new Audio(`/Damiano David - The First Time.mp3`);
+      audio.current = new Audio(`/DamianoDavidTheFirstTime.mp3`);
       audio.current.addEventListener('ended', () => {
         setIsPlaying(false);
       });
