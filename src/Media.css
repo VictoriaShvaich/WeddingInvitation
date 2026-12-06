@@ -246,25 +246,21 @@ h2 {
   font-size: 16px;
 }
 
-.site-content.russian .progBlock .content-block:nth-child(2),
-.site-content.russian .progBlock .content-block:nth-child(3),
-.site-content.russian .progBlock .content-block:nth-child(4) {
+
+.progBlock .content-block:nth-child(3){
   top: 10px;
 }
-.progBlock .content-block:nth-child(3){
-  top: 20px;
-}
-
-.progBlock .content-block:nth-child(1){
-  bottom: 15px;
- }
-
-.site-content.russian .progBlock .content-block:nth-child(1){
-  bottom: 20px;
-}
-.site-content.russian .progBlock .content-block:nth-child(3){
+.progBlock .content-block:nth-child(2){
   top: 0px;
 }
+
+.progBlock .content-block:nth-child(1) {
+  bottom: 25px;
+ }
+.progBlock .content-block:nth-child(4){
+  top: 25px;
+ }
+
 
 .time{
     height: 50%;
