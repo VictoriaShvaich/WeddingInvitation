@@ -1,5 +1,5 @@
 @media (max-width: 1024px) {
-.invText, .musicBlock > p, .dressCode, .child p, .formBlock{
+.invText, .musicBlock , .dressCode, .child p, .formBlock{
   width: 70%;
 }
 .headForm{
@@ -8,10 +8,6 @@
 
 .headerBlock header {
   padding-top: 50%;
-}
-
-.place {
-  height: 90vh;
 }
 
 .logoBlock img{
@@ -31,12 +27,19 @@
 .cart{
     background-image: url("/cartHi.webp");
 }
-.invText,.headForm, .musicBlock > p, .dressCode, .child p, .formBlock{
+.invText,.headForm, .musicBlock, .dressCode, .formBlock{
   width: 85%;
+}
+.child p{
+  width: 80%;
 }
 
 .invitation img {
   width: 50%;
+}
+
+.playlist{
+  left: 70px;
 }
 
 
@@ -146,15 +149,22 @@ h2 {
 
 }
 
+.musicBlock{
+  width: 100%;
+  padding: 0 ;
+}
+
 
 .playBlock {
-  width: 80%;
+  width: 100%;
+  padding: 0 ;
 }
 
 .playlist {
-  padding: 25px 35px;
-  left: 35px;
+  padding: 25px 25px;
+  left: 20px;
 }
+
 .playlist h3 {
   font-size: 18px;
 }
@@ -164,11 +174,12 @@ h2 {
 }
 
 .musicBlock > p {
+  padding: 0 15px;
   font-size: 26px;
 }
 
 .playlist img{
-  width: 150px;
+  width: 140px;
 }
 
 .history {
@@ -215,20 +226,20 @@ h2 {
 }
 
 .place {
-  height: 70vh;
-}
-
-.placeBlock {
+  padding: 70px 15px;
   gap: 15px;
-  padding: 20px 15px; 
 }
 
-.placeBlock .p1 {
-  font-size: 18px;
+
+.place .p1 {
+  font-size: 22px;
+  width: 90%;
 }
 
-.placeBlock .p2 {
+.place .p2 {
+  max-width: 85%;
   font-size: 14px;
+  line-height: 10px;
 }
 
 .programme p {

@@ -1,5 +1,5 @@
 
-.plastinca {
+.record {
   background-image: url('/plastinca.webp');
   background-size: cover;
   background-position: center;
@@ -7,14 +7,15 @@
 
   width: clamp(180px, 25vw, 300px);
   aspect-ratio: 1 / 1;
-  height: auto;
+  border-radius: 50%;
+  box-shadow: 10px 10px 10px rgb(169, 169, 169);
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  border-radius: 50%;
-  box-shadow: 10px 10px 10px rgb(169, 169, 169);
+  position: relative;
+  left: 30px;  
 }
 
 button {
@@ -25,22 +26,23 @@ button {
 
 /* Планшеты */
 @media (max-width: 1024px) {
-  .plastinca {
+  .record {
     width: clamp(200px, 30vw, 300px);
   }
 }
 
 /* Телефоны */
 @media (max-width: 768px) {
-  .plastinca {
+  .record {
     width: clamp(200px, 45vw, 270px);
     box-shadow: 5px 5px 8px rgb(169, 169, 169);
   }
 }
 
 /* Маленькие телефоны */
-@media (max-width: 380px) {
-  .plastinca {
-    width: 140px;
+@media (max-width: 440px) {
+  .record {
+    width: 200px;
+    left: -10px;
   }
 }

@@ -60,10 +60,7 @@ function App() {
     "Oliveto Sul Lago, Via Cà Venturoli, 720, 40024 Castel San Pietro Terme, Italie",
   )}`;
 
-  const address = text.place.p2;
-  const googleMapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    address,
-  )}`;
+  const googleMapsLink = `https://maps.app.goo.gl/jRZPYmkD89dLo1M56?g_st=it`;
 
   return (
     <>
@@ -181,10 +178,12 @@ function App() {
           </div>
 
           <div className="place padd" data-aos="fade-up">
-            <div className="placeBlock">
+            {/* <div className="placeBlock"> */}
               <h2>{text.place.h1}</h2>
-              <p className="p1">{text.place.p1}</p>
-              <p className="p2">{text.place.p2}</p>
+              <p className="p1">{text.place.p1[0]}</p>
+              <p className="p2">{text.place.p1[1]}</p>
+              <p className="p2">{text.place.p1[2]}</p>
+              <p className="p2">{text.place.p1[3]}</p>
               <img src={`${import.meta.env.BASE_URL}place.webp`} loading="lazy" alt="" data-aos="zoom-in" />
               <div data-aos="fade-up" data-aos-delay="150">
                 <Button
@@ -194,7 +193,7 @@ function App() {
                   target="_blank"
                   rel="noopener noreferrer"
                 />
-              </div>
+              {/* </div> */}
             </div>
           </div>
 

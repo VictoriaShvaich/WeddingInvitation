@@ -27,7 +27,7 @@ export default function AudioPlay() {
   };
 
   return (
-    <div className="plastinca">
+    <>
       <button className="audio-button" onClick={handleClick} type="button">
         {isPlaying ? (
           <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -40,6 +40,6 @@ export default function AudioPlay() {
           </svg>
         )}
       </button>
-    </div>
+    </>
   );
 }

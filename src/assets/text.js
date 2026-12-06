@@ -20,8 +20,7 @@ export const francText = {
   },
   place: {
     h1: "Lieu",
-    p1: "Oliveto sul lago",
-    p2: "Via Ca' Venturoli, 720 40024 Castel San Pietro Terme Italie",
+    p1: ["Oliveto sul lago", "Via Ca' Venturoli, 720","40024 Castel San Pietro Terme", "Italie"],
     btn: "Voir sur la carte",
   },
   programme: {
@@ -108,8 +107,7 @@ export const engText = {
   },
   place: {
     h1: "Venue",
-    p1: "Oliveto sul lago",
-    p2: "Via Ca' Venturoli, 720, 40024 Castel San Pietro Terme, Italy",
+    p1: ["Oliveto sul lago","Via Ca' Venturoli, 720 ", "40024 Castel San Pietro Terme", "Italy"],
     btn: "View on map",
   },
   programme: {
@@ -197,8 +195,7 @@ export const rusText = {
   },
   place: {
     h1: "Место",
-    p1: "Oliveto sul lago",
-    p2: "Via Ca' Venturoli, 720, 40024 Castel San Pietro Terme, Италия",
+    p1: ["Oliveto sul lago","Via Ca' Venturoli, 720", " 40024 Castel San Pietro Terme", "Италия"],
     btn: "Посмотреть на карте",
   },
   programme: {

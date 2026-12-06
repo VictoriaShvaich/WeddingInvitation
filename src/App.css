@@ -216,6 +216,8 @@ h1 {
   justify-content: center;
   align-items: center;
   gap: 50px;
+  width: 50%;
+  margin: 100px auto;
 }
 
 .playBlock {
@@ -223,7 +225,7 @@ h1 {
   text-align: center;
   display: flex;
   flex-direction: row;
-  width: 40%;
+  width: 100%;
   position: relative;
   justify-content: center;
   align-items: center;
@@ -235,7 +237,7 @@ h1 {
   background-position: center;
   box-shadow: 10px 10px 10px rgb(169, 169, 169);
   position: relative;
-  left: 50px;
+  left: 60px;
 }
 
 .playlist img {
@@ -256,7 +258,7 @@ h1 {
 }
 
 .musicBlock > p {
-  width: 60%;
+  width: 100%;
   font-family: "Italianno", cursive;
   font-style: normal;
   text-align: center;
@@ -264,12 +266,6 @@ h1 {
   font-size: 28px;
 }
 
-.record {
-  width: 100%;
-  height: 100%;
-  position: relative;
-  right: 20px;
-}
 
 .history {
   background-image: url("/backHist.webp"); /* Укажите нужную вам высоту блока */
@@ -392,20 +388,11 @@ h1 {
 
 .place {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100vw;
-  min-height: 600px;
-  height: 800px;
-  margin: 0;
-  box-sizing: border-box;
-}
-
-.placeBlock {
-  display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin: 0 auto;
+  box-sizing: border-box;
   text-align: center;
   color: white;
   gap: 15px;
@@ -414,34 +401,32 @@ h1 {
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
-
-  width: 100%;
   max-width: 500px;
-  height: 100%;
-  max-height: 800px;
 
-  padding: 40px 15px;
+  padding: 100px 25px;
   box-sizing: border-box;
 }
 
-.placeBlock h2 {
+.place h2 {
   margin-bottom: 10px;
 }
 
-.placeBlock .p1 {
+.place .p1 {
   font-family: "Cinzel", serif;
-  font-size: 24px;
-  margin: 0;
+  font-size: 28px;
+  margin-bottom: 10px;
+  
 }
 
-.placeBlock .p2 {
+.place .p2 {
   font-family: "Cinzel", serif;
   font-size: 18px;
   width: 100%;
   max-width: 65%;
+  line-height: 15px;
 }
 
-.placeBlock img {
+.place img {
   width: 100%;
 }
 
