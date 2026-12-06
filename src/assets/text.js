@@ -58,7 +58,7 @@ export const francText = {
       "Nous aimons beaucoup vos enfants, mais nous avons choisi de faire de ce mariage une célébration entre adultes. Nous espérons que cette décision vous permettra de profiter pleinement de la fête et de vous offrir, vous aussi, quelques jours de détente",
     form: {
       h1: "Quelques questions",
-      p1: "Pour nous aider à organiser au mieux chaque détail, merci de remplir ce formulaire avant le 1er février 2027. Nous avons hâte de vous retrouver en Italie !",
+      p1: "Pour nous aider à organiser au mieux chaque détail, merci de remplir ce formulaire avant le 1er avril 2027. Nous avons hâte de vous retrouver en Italie !",
       f1: {
         inp1: "Nom et prénom",
         inp2: "Serez-vous présent(e) ?",
@@ -146,7 +146,7 @@ export const engText = {
     "We adore your little ones, but we have chosen to make our wedding an adults-only celebration. We hope this will give you the chance to fully enjoy the party and treat yourselves to a few relaxing days as well.",
   form: {
     h1: "A few questions",
-    p1: "To help us plan every detail as best we can, please fill in this form before 1 February 2027. We can't wait to see you in Italy!",
+    p1: "To help us plan every detail as best we can, please fill in this form before 1 April 2027. We can't wait to see you in Italy!",
     f1: {
       inp1: "Full name",
       inp2: "Will you be attending?",
@@ -195,7 +195,7 @@ export const rusText = {
   },
   place: {
     h1: "Место",
-    p1: ["Oliveto sul lago","Via Ca' Venturoli, 720", " 40024 Castel San Pietro Terme", "Италия"],
+    p1: ["Oliveto sul lago","Via Ca' Venturoli, 720", " 40024 Castel San Pietro Terme", "Italy"],
     btn: "Посмотреть на карте",
   },
   programme: {
@@ -234,7 +234,7 @@ export const rusText = {
     "Мы очень любим ваших детей, но решили сделать нашу свадьбу праздником только для взрослых. Надеемся, что так вы сможете в полной мере насладиться торжеством и тоже подарить себе несколько дней отдыха.",
   form: {
     h1: "Несколько вопросов",
-    p1: "Чтобы мы могли как можно лучше продумать каждую деталь, пожалуйста, заполните эту форму до 1 февраля 2027 года. Мы с нетерпением ждём встречи с вами в Италии!",
+    p1: "Чтобы мы могли как можно лучше продумать каждую деталь, пожалуйста, заполните эту форму до 1 апреля 2027 года. Мы с нетерпением ждём встречи с вами в Италии!",
     f1: {
       inp1: "Имя и фамилия",
       inp2: "Вы будете с нами?",
