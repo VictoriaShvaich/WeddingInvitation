@@ -47,7 +47,8 @@ html, body {
   overflow-x: clip;
   margin: 0 auto;
   background-color: #fffefb;
-  background-image: url("/backPaper.webp");
+  background-image: url("/backPaper.png");
+  background-position: center;
   background-repeat: repeat;
   background-size: 900px auto;
 }
@@ -597,7 +598,7 @@ h1 {
   background-image: url("/col4.png");
 }
 .col5 {
-  background-image: url("/col5.jpg");
+  background-image: url("/col5.png");
 }
 
 .child {
@@ -726,9 +727,10 @@ input::placeholder {
 footer {
   display: flex;
   flex-direction: row;
-  background-image: url("/footer.webp");
-    background-size: cover;
-  background-position: center;
+  background-image: url("/footer.png");
+    background-position: center;
+  background-repeat: repeat;
+  background-size: 900px auto;
   color: white;
   justify-content: center;
   align-items: center;
