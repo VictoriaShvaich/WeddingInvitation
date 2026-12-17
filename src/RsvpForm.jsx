@@ -115,6 +115,7 @@ const RsvpForm = ({ text }) => {
       <h2>{text.form.h1}</h2>
 
       <p className="headForm">{text.form.p1}</p>
+      <p className="headForm">{text.form.p2}</p>
 
       <form onSubmit={handleSubmit} noValidate>
         <div className="f1">

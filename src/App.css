@@ -552,22 +552,23 @@ h1 {
 
 .dressCode {
   margin: 100px auto;
-  width: 50%;
   text-align: center;
 }
 .dressCode p {
+  width: 50%;
   font-family: "Italianno", cursive;
   font-style: normal;
   text-align: center;
   font-weight: 400;
   font-size: 28px;
+  margin: auto;
 }
 
 .color {
   display: flex;
   flex-direction: row;
   justify-content: center;
-  margin: 25px;
+  margin: 25px 0;
   gap: 25px;
 }
 
@@ -584,20 +585,20 @@ h1 {
 }
 
 .col1 {
-  background-image: url("/col1.webp");
+  background-image: url("/col1.jpg");
 }
 .col2 {
-  background-image: url("/col2.webp");
+  background-image: url("/col2.jpg");
 }
 .col3 {
-  background-image: url("/col3.webp");
+  background-image: url("/col3.jpg");
 }
 .col4 {
-  background-image: url("/col4.webp");
+  background-image: url("/col4.jpg");
 }
-/* .col5 {
-  background-image: url("/backChil.png");
-} */
+.col5 {
+  background-image: url("/col5.jpg");
+}
 
 .child {
   background-image: url("/backChil.webp");
@@ -632,8 +633,12 @@ h1 {
   text-align: center;
   font-family: "Cinzel", serif;
   font-size: 18px;
-  width: 70%;
-  margin: 0 auto 20px;
+  width: 80%;
+  margin: 0 auto 10px;
+}
+
+.f1{
+  margin-top: 20px;
 }
 
 .f1,
@@ -721,7 +726,9 @@ input::placeholder {
 footer {
   display: flex;
   flex-direction: row;
-  background-color: #403f23;
+  background-image: url("/footer.webp");
+    background-size: cover;
+  background-position: center;
   color: white;
   justify-content: center;
   align-items: center;

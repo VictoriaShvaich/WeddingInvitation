@@ -225,6 +225,7 @@ function App() {
               <div className="col2"></div>
               <div className="col3"></div>
               <div className="col4"></div>
+              <div className="col5"></div>
             </div>
           </div>
 
